@@ -7,3 +7,4 @@ cypress/reports/
 
 # IDE/editor
 .idea/
+*.iml
