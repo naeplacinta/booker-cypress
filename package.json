@@ -1,0 +1,11 @@
+{
+  "name": "booker-cy",
+  "version": "1.0.0",
+  "description": "Cypress API Testing Demo Project",
+  "devDependencies": {
+    "@testing-library/cypress": "^10.1.0",
+    "cypress": "^15.9.0",
+    "cypress-mochawesome-reporter": "^3.8.2",
+    "typescript": "^5.9.3"
+  }
+}

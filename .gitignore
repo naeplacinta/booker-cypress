@@ -1,0 +1,9 @@
+# Dependencies
+node_modules/
+
+# Cypress artifacts
+cypress/screenshots/
+cypress/reports/
+
+# IDE/editor
+.idea/
